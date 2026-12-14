@@ -1,7 +1,7 @@
 {
-  "cycle": "2026-12-07",
-  "periodStart": "2026-12-07",
-  "periodEnd": "2026-12-13",
+  "cycle": "2026-12-14",
+  "periodStart": "2026-12-14",
+  "periodEnd": "2026-12-20",
   "cycleMode": "weekly",
   "cycleStartDay": 1,
   "timezone": "Europe/London",
@@ -13,38 +13,17 @@
     10
   ],
   "boardSize": 25,
-  "totalWagered": 561.68,
-  "playerCount": 4,
-  "cacheUpdatedAt": "2026-12-13 13:08:47",
-  "updatedAt": "2026-12-13T13:08:47.304Z",
+  "totalWagered": 0.03,
+  "playerCount": 1,
+  "cacheUpdatedAt": "2026-12-14 10:27:45",
+  "updatedAt": "2026-12-14T10:27:45.306Z",
   "entries": [
     {
       "rank": 1,
-      "masked": "Sl********20",
-      "hash": "b314a5f42bd6531d",
-      "wagered": 393.26,
+      "masked": "5s*****ob",
+      "hash": "c0ba82276fa42477",
+      "wagered": 0.03,
       "prize": 25
-    },
-    {
-      "rank": 2,
-      "masked": "Sp******ob",
-      "hash": "691465c5435c018f",
-      "wagered": 147.86,
-      "prize": 15
-    },
-    {
-      "rank": 3,
-      "masked": "Ya*******ar",
-      "hash": "e0b47f13899b3b2a",
-      "wagered": 20.29,
-      "prize": 10
-    },
-    {
-      "rank": 4,
-      "masked": "Ho****ma",
-      "hash": "e8d99ee0b4f8f463",
-      "wagered": 0.28,
-      "prize": 0
     }
   ]
 }

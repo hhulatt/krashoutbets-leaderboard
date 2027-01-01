@@ -1,0 +1,101 @@
+{
+  "cycle": "2026-12-01",
+  "periodStart": "2026-12-01",
+  "periodEnd": "2026-12-31",
+  "cycleMode": "monthly",
+  "cycleStartDay": 1,
+  "timezone": "Europe/London",
+  "fullUsernames": false,
+  "prizePool": 250,
+  "prizes": [
+    100,
+    60,
+    40,
+    30,
+    20
+  ],
+  "boardSize": 25,
+  "totalWagered": 7786.43,
+  "playerCount": 11,
+  "cacheUpdatedAt": "2027-01-01 03:30:15",
+  "updatedAt": "2027-01-01T03:30:15.809Z",
+  "entries": [
+    {
+      "rank": 1,
+      "masked": "Sl********20",
+      "hash": "b314a5f42bd6531d",
+      "wagered": 2685.31,
+      "prize": 100
+    },
+    {
+      "rank": 2,
+      "masked": "Sp******ob",
+      "hash": "691465c5435c018f",
+      "wagered": 2037.38,
+      "prize": 60
+    },
+    {
+      "rank": 3,
+      "masked": "co*****y1",
+      "hash": "c9723ded24c1e979",
+      "wagered": 1588.69,
+      "prize": 40
+    },
+    {
+      "rank": 4,
+      "masked": "qu*******k1",
+      "hash": "30149dec288e23b5",
+      "wagered": 607.57,
+      "prize": 30
+    },
+    {
+      "rank": 5,
+      "masked": "ma****00",
+      "hash": "5c950e658e5a8d13",
+      "wagered": 383.69,
+      "prize": 20
+    },
+    {
+      "rank": 6,
+      "masked": "5s*****ob",
+      "hash": "c0ba82276fa42477",
+      "wagered": 253.6,
+      "prize": 0
+    },
+    {
+      "rank": 7,
+      "masked": "lo**********y1",
+      "hash": "c66667df2081dd82",
+      "wagered": 73.6,
+      "prize": 0
+    },
+    {
+      "rank": 8,
+      "masked": "Ya*******ar",
+      "hash": "e0b47f13899b3b2a",
+      "wagered": 69.61,
+      "prize": 0
+    },
+    {
+      "rank": 9,
+      "masked": "In***45",
+      "hash": "8c7f01323b56dcdc",
+      "wagered": 46.17,
+      "prize": 0
+    },
+    {
+      "rank": 10,
+      "masked": "Ho****ma",
+      "hash": "e8d99ee0b4f8f463",
+      "wagered": 40.7,
+      "prize": 0
+    },
+    {
+      "rank": 11,
+      "masked": "la*******sh",
+      "hash": "63fc1fc44211a289",
+      "wagered": 0.1,
+      "prize": 0
+    }
+  ]
+}
